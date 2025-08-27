@@ -1,0 +1,48 @@
+.navbar {
+  display: flex;
+  background-color: rgb(218, 223, 228);
+  padding: 10px;
+  align-items: center;
+  justify-content: space-between;
+}
+.n-users {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.navbar .logo {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.n-users span {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.n-users button {
+  padding: 7px;
+  background-color: rgb(167, 173, 179);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.n-users button:hover {
+  background-color: rgb(155, 160, 164);
+}
+.n-users img {
+  background-color: aliceblue;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+/*
+@media screen and (min-width: 480px) {
+  .logo {
+    display: none;
+  }
+} */

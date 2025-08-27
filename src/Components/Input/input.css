@@ -1,0 +1,34 @@
+.input {
+  height: 50px;
+  background-color: white;
+
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.input input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  outline: none;
+}
+
+.send {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.send .send-icon {
+  font-size: 20px;
+  cursor: pointer;
+}
+.send button {
+  padding: 6px;
+  width: 60px;
+  background-color: rgb(94, 173, 173);
+  border: none;
+  border-radius: 2px;
+  cursor: pointer;
+}

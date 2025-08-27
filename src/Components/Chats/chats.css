@@ -1,0 +1,30 @@
+.s-users {
+  cursor: pointer;
+  margin-top: 6px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 2px;
+}
+
+.s-users:hover {
+  background-color: rgb(215, 212, 212);
+  border-radius: 5px;
+}
+
+.s-users img {
+  width: 34px;
+  height: 34px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.s-users span {
+  font-size: 16px;
+  font-weight: 500;
+}
+.s-users p {
+  margin: 0px;
+  font-size: 12px;
+}

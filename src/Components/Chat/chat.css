@@ -1,0 +1,27 @@
+.chat {
+  flex: 2;
+  border-left: 1px solid gray;
+}
+
+.chat-info {
+  height: 40px;
+  background-color: lightgrey;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+.chat-info span {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.chat-icon {
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: rgb(8, 52, 52);
+  cursor: pointer;
+}
